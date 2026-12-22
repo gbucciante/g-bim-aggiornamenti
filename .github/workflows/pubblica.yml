@@ -1,0 +1,29 @@
+# Crea una release di GitHub per ogni cartella versioni/<versione> che non ne ha ancora una.
+# G-BIM legge l'ultima release (Aiuto › Controlla aggiornamenti).
+name: Pubblica versione
+on:
+  push:
+    branches: [main]
+    paths: ['versioni/**', '.github/workflows/pubblica.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crea le release mancanti
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          for d in $(ls -d versioni/*/ | sort -V); do
+            v=$(basename "$d")
+            if gh release view "v$v" >/dev/null 2>&1; then continue; fi
+            title=$(jq -r '.title // ("G-BIM " + .version)' "$d/gbim-aggiornamenti.json")
+            jq -r '.notes // ""' "$d/gbim-aggiornamenti.json" > /tmp/note.md
+            gh release create "v$v" "$d"* --target "$GITHUB_SHA" --title "$title" --notes-file /tmp/note.md --latest=false
+          done
+          last=$(ls versioni | sort -V | tail -1)
+          gh release edit "v$last" --latest
