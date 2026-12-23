@@ -1,0 +1,16 @@
+{
+  "version": "7.15.0",
+  "title": "G-BIM 7.15.0 — Modellatore 3D con percorso IFC",
+  "date": "2026-12-23",
+  "notes": "## Novità della 7.15.0\n\n- **Modellatore 3D** (menu Solidi 3D): schizzi con vincoli e quote su piani e facce, piani e assi di costruzione, Estrudi, Rivoluzione, Sweep, Loft, primitive, Premi/Tira, Raccordo, Smusso, Svuota, Combina, serie e simmetrie. Sostituisce i vecchi strumenti per forme libere e solidi.\n- **Cronologia e parametri**: si cambia una misura e il modello si ricostruisce.\n- **Materiali**: ogni corpo ha il suo, anche nuovo, con volume, superficie e peso.\n- **Percorso IFC**: classe e tipo predefinito si scelgono dall'albero IFC; i codici Uniclass e UNI 8290 proposti seguono la classe.\n- I corpi riportati nel progetto entrano in pianta, 3D, sezioni, abachi, computo ed export IFC; un doppio clic li riapre.\n- I progetti già salvati si aprono come prima.",
+  "windows": {
+    "file": "G-BIM-exe-7.15.0.zip",
+    "sha256": "3c71e7a8042bc6669caf6bd0378d9a214dfa09c04d902f14f7a1ab8efcf55ea8",
+    "size": 27962962
+  },
+  "web": {
+    "file": "G-BIM-web-7.15.0.html",
+    "sha256": "84b79ee79615c40bf010085e4d3efacb23262e1433c3d2d59496f1bc0db78c51",
+    "size": 18184246
+  }
+}
