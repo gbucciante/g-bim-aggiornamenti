@@ -1,0 +1,16 @@
+{
+  "version": "7.14.0",
+  "title": "G-BIM 7.14.0 — Apre i progetti di Archicad",
+  "date": "2026-12-23",
+  "notes": "## Novità della 7.14.0\n\n- **Apre i progetti di Archicad (.pln, .bpn)** senza Archicad: comando «Apri progetto di Archicad (PLN, BPN)…» nel menu Archivio, nella versione per Windows e in quella web.\n- Arrivano piani, lucidi, materiali e strutture composte, muri, solai, tetti, porte, finestre, pilastri, travi, scale e parapetti con le loro misure.\n- Un resoconto dice che cosa è stato letto. Non vengono importati forme Morph, disegni 2D, quote, testi e tavole; di porte e finestre vanno controllati tipo e verso di apertura.\n- Il lettore è stato provato con file di Archicad 21: con altre versioni può leggere meno.",
+  "windows": {
+    "file": "G-BIM-exe-7.14.0.zip",
+    "sha256": "294463738e711a89e18ed895f8f75726dad27819e5819303411b9381990f1ea9",
+    "size": 26520743
+  },
+  "web": {
+    "file": "G-BIM-web-7.14.0.html",
+    "sha256": "9cc3221b0864478e6a8204a542cd96b93a2eae676e795b2741376271e5b2ae32",
+    "size": 14816548
+  }
+}
