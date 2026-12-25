@@ -1,0 +1,16 @@
+{
+  "version": "7.17.0",
+  "title": "G-BIM 7.17.0 — Domande guidate per il percorso IFC",
+  "date": "2026-12-25",
+  "notes": "## Novità della 7.17.0\n\n- **Domande guidate per il percorso IFC**: per classificare un oggetto si risponde a domande con menu a tendina; ogni risposta decide la domanda successiva, fino alla classe e al tipo IFC.\n- Cambiando una risposta si ripete solo quello che viene dopo; riaprendo la finestra si ritrovano le risposte date.\n- L'albero delle classi resta nella scheda «Albero completo».\n- Le stesse domande valgono anche per muri, solai e gli altri elementi del progetto.",
+  "windows": {
+    "file": "G-BIM-exe-7.17.0.zip",
+    "sha256": "a0ea40bee2ffb28698b48935f6120db07c7e4d4bdf569f3a20a7702c3689b4f9",
+    "size": 28027454
+  },
+  "web": {
+    "file": "G-BIM-web-7.17.0.html",
+    "sha256": "14decb3d420ec617fed63217e18beb4d4b1f03fd6b293bf643422003554dd332",
+    "size": 18233667
+  }
+}
