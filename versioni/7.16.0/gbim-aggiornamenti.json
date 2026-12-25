@@ -1,0 +1,16 @@
+{
+  "version": "7.16.0",
+  "title": "G-BIM 7.16.0 — Modellatore 3D nell'unità del disegno",
+  "date": "2026-12-25",
+  "notes": "## Novità della 7.16.0\n\n- **Modellatore 3D nell'unità del disegno**: misure, quote, ingombri e posizione seguono le Unità di lavoro del progetto, di solito metri.\n- I modelli già salvati in un'altra unità si convertono all'apertura e restano grandi uguali.\n- In un campo si può scrivere anche un'altra unità, per esempio 30cm o 5mm.\n- I nuovi solidi partono con misure da edificio: una scatola nasce di 1 metro.\n- Windows: l'unità del disegno si cambia in Opzioni › Preferenze progetto › Unità di lavoro.",
+  "windows": {
+    "file": "G-BIM-exe-7.16.0.zip",
+    "sha256": "1267d02f3d0ac3ecef63cb19870874085f722de72250ee4b8b16b8fbe299c0bf",
+    "size": 28023207
+  },
+  "web": {
+    "file": "G-BIM-web-7.16.0.html",
+    "sha256": "b1ea543b4504a17c08ffea9095ac771aaa27e7f60f53b0b0950e9c9f0660f35a",
+    "size": 18183690
+  }
+}
