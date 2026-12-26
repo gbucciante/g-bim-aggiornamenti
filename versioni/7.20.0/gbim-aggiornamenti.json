@@ -1,0 +1,16 @@
+{
+  "version": "7.20.0",
+  "title": "G-BIM 7.20.0 — Spostare corpi, schizzi e piani da un vertice a un altro",
+  "date": "2026-12-26",
+  "notes": "## Novità della 7.20.0\n\n- **Da un vertice a un altro**: nel modellatore 3D si trascina un vertice di un corpo o di uno schizzo su un altro vertice, anche di un oggetto del progetto, e i due combaciano.\n- **Sposta da un vertice** (V): lo stesso con due clic, anche per piani e assi di costruzione, e con copia dei corpi.\n- Sagoma e distanza si vedono mentre si sposta; le estrusioni seguono il loro schizzo.",
+  "windows": {
+    "file": "G-BIM-exe-7.20.0.zip",
+    "sha256": "2f3f665609d98d52f6b45c7999819ce12df8ec8bfca0c17601c866dda3b2263d",
+    "size": 28164345
+  },
+  "web": {
+    "file": "G-BIM-web-7.20.0.html",
+    "sha256": "936f583dc606191691239280ac8bed8cea8449e2c2dc4b88dc2afd9e07858bd0",
+    "size": 18445328
+  }
+}
