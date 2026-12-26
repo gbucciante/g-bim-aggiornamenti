@@ -1,0 +1,16 @@
+{
+  "version": "7.18.1",
+  "title": "G-BIM 7.18.1 — Aggiornamento anche con G-BIM.exe in uso",
+  "date": "2026-12-26",
+  "notes": "## Novità della 7.18.1\n\n- **Aggiornamento anche con G-BIM.exe in uso**: «Aggiorna ora» non si ferma più con l'errore «Il file è utilizzato da un altro processo (os error 32)». Se l'antivirus, OneDrive o un'altra finestra di G-BIM tengono aperto il programma, la nuova versione prende il suo posto appena chiudi G-BIM; «Riavvia ora» chiude e riapre G-BIM con lo stesso progetto.\n- Vale anche per «Torna a questa» nelle versioni precedenti.\n- Se il cambio non riesce nemmeno dopo la chiusura, al prossimo avvio G-BIM lo dice e offre «Completa l'aggiornamento».\n- La versione web cambia solo nel numero.",
+  "windows": {
+    "file": "G-BIM-exe-7.18.1.zip",
+    "sha256": "b79006d7f5c33a6abb33bf7b68763d604d083719654d290671a85570e07733d2",
+    "size": 28285694
+  },
+  "web": {
+    "file": "G-BIM-web-7.18.1.html",
+    "sha256": "b3afe1316b918f1b5009d4b354825ef894905bdc6c2c599eede40e5bd40af938",
+    "size": 18330755
+  }
+}
