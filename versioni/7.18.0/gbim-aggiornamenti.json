@@ -1,0 +1,16 @@
+{
+  "version": "7.18.0",
+  "title": "G-BIM 7.18.0 — Schizzi sugli oggetti del progetto e quote assolute",
+  "date": "2026-12-26",
+  "notes": "## Novità della 7.18.0\n\n- **Schizzo sulle facce del progetto**: con Nuovo schizzo si sceglie una faccia di un muro, di un solaio o di un altro oggetto; la faccia si evidenzia tutta.\n- **Oggetti esistenti nello schizzo**: visibili, in trasparenza o nascosti.\n- **Piani e assi di costruzione** su facce, spigoli e vertici degli oggetti del progetto, anche coperti da altro: Tab o clic destro passa all'oggetto dietro.\n- **Quote** dal piano e dallo zero assoluto del progetto per corpi, schizzi, facce e punti.\n- Segno verde su Fine schizzo, rosso su Annulla.",
+  "windows": {
+    "file": "G-BIM-exe-7.18.0.zip",
+    "sha256": "885fcbca368b52a05f2d4eaa46d8a546c5f5d1307173273cc6bbc005f02d5a7f",
+    "size": 28078475
+  },
+  "web": {
+    "file": "G-BIM-web-7.18.0.html",
+    "sha256": "27144a327f7569a55b2a1daf006c7a32ddbc4b84e8aacbf52266127924470953",
+    "size": 18330376
+  }
+}
