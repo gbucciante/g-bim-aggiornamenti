@@ -1,0 +1,16 @@
+{
+  "version": "7.19.0",
+  "title": "G-BIM 7.19.0 — Polilinee, intersezioni apparenti ed Estrudi fino a una faccia",
+  "date": "2026-12-26",
+  "notes": "## Novità della 7.19.0\n\n- **Estrudi fino a una faccia** arriva alla faccia scelta, da tutte e due le parti dello schizzo; vanno bene anche facce inclinate e curve.\n- **Intersezioni** negli schizzi: il disegno si aggancia anche a quelle apparenti, fra linee che si incontrano solo se prolungate.\n- **Polilinea** con linee, archi tangenti e archi per 3 punti in un'unica catena (tasti W, A, L, C).\n- Comprende la correzione della 7.18.1: l'aggiornamento non si ferma più se G-BIM.exe è tenuto aperto da un altro programma.",
+  "windows": {
+    "file": "G-BIM-exe-7.19.0.zip",
+    "sha256": "efd716f99c92be9e834c2671767e3dc4f434abd243c1b4ebc237b10c79a2d26b",
+    "size": 28151797
+  },
+  "web": {
+    "file": "G-BIM-web-7.19.0.html",
+    "sha256": "1766a6d4302ebd73fa75f3eca070288f1b0d3ee7fa6d332c7f594b57911045a6",
+    "size": 18394534
+  }
+}
