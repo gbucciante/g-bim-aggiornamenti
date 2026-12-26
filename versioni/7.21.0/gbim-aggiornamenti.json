@@ -1,0 +1,16 @@
+{
+  "version": "7.21.0",
+  "title": "G-BIM 7.21.0 — Trovare la classe IFC scrivendo il nome",
+  "date": "2026-12-26",
+  "notes": "## Novità della 7.21.0\n\n- **Percorso IFC dal nome**: si scrive il nome dell'oggetto (lavandino, grondaia, plinto…) e G-BIM trova classe e tipo giusti nel catalogo.\n- Invio, frecce o clic per scegliere; domande e albero si portano da soli su quella voce.\n- Vanno bene anche plurali e piccoli errori di battitura.\n- Versione web: corretto un errore che, nei browser più recenti, poteva chiudere la finestra Percorso IFC.",
+  "windows": {
+    "file": "G-BIM-exe-7.21.0.zip",
+    "sha256": "b6f964251cdfcf2a85bc6fd91c3805b009635ec9102c12eb91f4dcec2eb52a49",
+    "size": 28148909
+  },
+  "web": {
+    "file": "G-BIM-web-7.21.0.html",
+    "sha256": "72b1a757ab82810738a1f257029534b7934f485a5c5cacc9f25f0fc3960d71cf",
+    "size": 18495343
+  }
+}
