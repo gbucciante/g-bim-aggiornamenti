@@ -1,0 +1,16 @@
+{
+  "version": "7.25.0",
+  "title": "G-BIM 7.25.0 — Abbaini: copertura, muri e serramento uno per uno",
+  "date": "2026-12-27",
+  "notes": "## Novità della 7.25.0\n\n- **Abbaini, una parte alla volta**: copertura, muri e serramento si modificano separatamente. Nel 3D il primo clic seleziona l'abbaino, il secondo la parte sotto il cursore; il doppio clic apre le sue impostazioni.\n- **Copertura**: tipo, pendenza, sporgenze sul fronte e sui lati, materiale o struttura a strati.\n- **Muri**: fronte e fianchi, uguali o ciascuno con materiale, spessore e strati propri.\n- **Serramento**: tipo, misure, posizione, forma, telaio, ante, oscuranti, inferriate, cornici e davanzali, come una finestra.\n- Gli abbaini già disegnati restano com'erano finché non si modificano.\n\n## Dalla 7.24.0\n\n- **Doppio clic su un oggetto**: apre la sua modifica in ogni vista: pianta, sezioni e alzati, Finestra 3D.\n- Restano come prima la linea di sezione (apre la sua vista), i solidi del modellatore 3D (riaprono il loro modello), il bordo dei dettagli e la fine di un disegno per punti.\n- Le barre che compaiono con la selezione non prendono più il secondo clic.\n- **Canale di gronda su un lato**: posa una gronda standard, semicircolare da 15 cm con le testate chiuse, in pianta e nel 3D. Le grondaie già posate con le misure sbagliate si correggono da sole aprendo il progetto.",
+  "windows": {
+    "file": "G-BIM-exe-7.25.0.zip",
+    "sha256": "04db4c6891ec5da8162d25c947a9c7fc9b6a6f349b4439415cc12018a24b77f7",
+    "size": 28617285
+  },
+  "web": {
+    "file": "G-BIM-web-7.25.0.html",
+    "sha256": "440a37157b85f324f3d563c3d3782b15775d5fdb0cf752bf7f695afa2eeb9648",
+    "size": 18522035
+  }
+}
