@@ -1,0 +1,16 @@
+{
+  "version": "7.23.0",
+  "title": "G-BIM 7.23.0 — Colmo degli abbaini e scossaline nel 3D",
+  "date": "2026-12-27",
+  "notes": "## Novità della 7.23.0\n\n- **Colmo degli abbaini**: non può più superare quello della falda che ospita l'abbaino, con copertura a due falde, a padiglione o a una falda.\n- Se serve, G-BIM abbassa il fronte, poi riduce la pendenza, poi porta il fronte più in basso; un messaggio dice che cosa ha limitato.\n- Vale anche per gli abbaini dei progetti già salvati, nel 3D, in pianta, nelle sezioni e nell'IFC.\n\n## Dalla 7.22.0\n\n- **Scossaline e grondaie nel 3D**: scelto il tipo, un clic sull'elemento nella Finestra 3D posa la lamiera sul lato più vicino, su qualunque piano.\n- Funzionano bordo, raccordo falda-muro, converse del camino, copertina del parapetto, davanzale, colmo, lamiera piana e grondaia.\n- Anche il percorso libero si disegna nel 3D, per punti: doppio clic o Invio per finire.\n- Se l'elemento non è adatto, un messaggio dice che cosa cliccare.",
+  "windows": {
+    "file": "G-BIM-exe-7.23.0.zip",
+    "sha256": "c77456468f8ed1579a41a0bb64b3168d8d44bfc445b1bd4387a248ddbdc4c5a7",
+    "size": 28702747
+  },
+  "web": {
+    "file": "G-BIM-web-7.23.0.html",
+    "sha256": "910de7d3339a41504546bd6be620986e50b0dbc93f4f3fb2cd4bb8da86a17932",
+    "size": 18503041
+  }
+}
