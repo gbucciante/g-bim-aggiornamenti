@@ -1,0 +1,16 @@
+{
+  "version": "7.29.0",
+  "title": "G-BIM 7.29.0 — Specchia tiene l'originale",
+  "date": "2026-12-28",
+  "notes": "## Novità della 7.29.0\n\n- **Specchia tiene l'originale** e aggiunge la copia riflessa, in pianta, sezioni, alzati e 3D.\n- **Opzione «Cancella l'originale»**: una casella che compare durante il comando, o il tasto C. Vale solo per quel comando.\n- Nei menu c'è anche «Specchia cancellando l'originale».",
+  "windows": {
+    "file": "G-BIM-exe-7.29.0.zip",
+    "sha256": "432d1773aea5f83c47c7d34cedcda84f4aadf5a7b4c13ae4c4e2a26ca124ba09",
+    "size": 28723543
+  },
+  "web": {
+    "file": "G-BIM-web-7.29.0.html",
+    "sha256": "48b575ab6d708fc6591e84f41de57910a35e358fe4b600f75cea41c401621d35",
+    "size": 18548205
+  }
+}
