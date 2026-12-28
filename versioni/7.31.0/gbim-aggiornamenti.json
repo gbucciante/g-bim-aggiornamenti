@@ -1,0 +1,16 @@
+{
+  "version": "7.31.0",
+  "title": "G-BIM 7.31.0 — Parametri delle parti degli abbaini",
+  "date": "2026-12-28",
+  "notes": "## Novità della 7.31.0\n\n- **Pipetta e Siringa sulle parti degli abbaini**: si trasferiscono i parametri della sola copertura, dei muri o del serramento.\n- Nel 3D Alt+clic preleva la parte sotto il cursore, Ctrl+Alt+clic la trasferisce. In pianta e dai menu vale la parte scelta nelle proprietà.\n- Funziona anche fra un abbaino e una falda, un muro o una finestra.\n- Alt+clic e Ctrl+Alt+clic valgono ora nel 3D per tutti gli elementi.\n\n## Dalla 7.30.0\n\n- **Porta i testi in primo piano**: testi, etichette, quote e scritte degli oggetti davanti a tutto.\n- **Porta i retini in primo piano**: lo stesso per tutti i retini.\n- **Finestra «Ordine di visualizzazione»**: l'elenco degli oggetti della pianta, da trascinare sopra o sotto con il mouse.\n- Le tre voci sono in Edita › Ordine, nella barra della selezione e con il tasto destro.\n- Versione web: icone anche nei sottomenu.",
+  "windows": {
+    "file": "G-BIM-exe-7.31.0.zip",
+    "sha256": "b389299478337db91ce96febc0840a02f20220b191c6011baf0220f4614332ee",
+    "size": 28814215
+  },
+  "web": {
+    "file": "G-BIM-web-7.31.0.html",
+    "sha256": "a81f7325986108f53e6cfdc11d05d5ff29542fdbbb320cfa03abf2158dbacde0",
+    "size": 18576069
+  }
+}
