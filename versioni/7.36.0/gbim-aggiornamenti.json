@@ -1,0 +1,16 @@
+{
+  "version": "7.36.0",
+  "title": "G-BIM 7.36.0 — Testa della falda, ala negativa, Isola",
+  "date": "2026-12-28",
+  "notes": "## Novità della 7.36.0\n\n- **Testa della falda (al colmo)**: verticale, cioè perpendicolare al suolo, oppure perpendicolare all'altra falda. Si sceglie nella modifica della falda (doppio clic) e vale in 3D, sezioni, alzati e IFC.\n- In Windows, nella modifica della falda c'è anche **Taglio del cornicione**, verticale o perpendicolare alla falda.\n- **Lattonerie, ala negativa**: sotto lo zero l'ala va nell'altro verso, verso l'esterno del bordo, con la stessa pendenza della falda. Si scrive il valore o si usa il pulsante −.\n- **Isola**: mostra solo la selezione, su tutti i piani, in pianta, sezioni, alzati e 3D. Si può isolare anche una sola finestra senza il suo muro. «Mostra tutto» riporta ogni cosa.\n",
+  "windows": {
+    "file": "G-BIM-exe-7.36.0.zip",
+    "sha256": "b1bd1eaf7a43ec25894569977292e9515b7479473a23d7b820c76ccbc75bc4f8",
+    "size": 29101132
+  },
+  "web": {
+    "file": "G-BIM-web-7.36.0.html",
+    "sha256": "bcf6b005ee2420ff7c47145e161abef19dd638cf12d025180ed9f7b425e4657c",
+    "size": 18642013
+  }
+}
