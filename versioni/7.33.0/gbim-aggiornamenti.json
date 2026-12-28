@@ -1,0 +1,16 @@
+{
+  "version": "7.33.0",
+  "title": "G-BIM 7.33.0 — Manti 3D e tetto ventilato sugli abbaini",
+  "date": "2026-12-28",
+  "notes": "## Novità della 7.33.0\n\n- **Manti 3D sugli abbaini**: coppi, tegole marsigliesi, tegole canadesi e lamiera anche sulla copertura degli abbaini, a due falde, a padiglione e a una falda, con pezzi di colmo e di displuvio e raccordo nei compluvi con il tetto.\n- **Tetto ventilato sugli abbaini**: controlistelli, listelli o assito sotto il manto, come sulle falde.\n- Si scelgono nelle impostazioni dell'abbaino, parte Copertura, o con i comandi di Progettazione › Manti e lattonerie, che valgono anche per gli abbaini selezionati.\n- Valgono nel 3D, nelle sezioni, nel computo e nell'IFC, e passano con Pipetta e Siringa.\n- Il colmo dell'abbaino, manto compreso, resta sotto quello della falda.\n- In Windows il manto di copertura si imposta anche per le falde nella Palette Informazioni.\n- Gli abbaini già disegnati restano com'erano finché non si sceglie un manto.\n",
+  "windows": {
+    "file": "G-BIM-exe-7.33.0.zip",
+    "sha256": "91f42cd5dbd99847258f0ec3b8fb099308a966f858dcb04af898303594f98e0b",
+    "size": 29071461
+  },
+  "web": {
+    "file": "G-BIM-web-7.33.0.html",
+    "sha256": "19a2d01717acad9c44c33accc8e534b259af734f27084389553badc44c8b46ae",
+    "size": 18604471
+  }
+}
