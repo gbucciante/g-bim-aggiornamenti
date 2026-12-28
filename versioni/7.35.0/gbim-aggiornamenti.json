@@ -1,0 +1,16 @@
+{
+  "version": "7.35.0",
+  "title": "G-BIM 7.35.0 — Lattonerie sugli abbaini",
+  "date": "2026-12-28",
+  "notes": "## Novità della 7.35.0\n\n- **Lattonerie sugli abbaini**: canali di gronda, scossaline di bordo, cappa di colmo e di displuvio, raccordo fra la falda e i muri, davanzale sotto la finestra. Si posano con un clic sull'abbaino, in pianta o nel 3D, con gli stessi comandi delle falde.\n- **Conversa di compluvio**: nuovo tipo di lamiera, fra l'abbaino e la falda o fra due falde. Sotto un manto in 3D resta coperta dalle tegole.\n- Con uno o più abbaini selezionati: Canali di gronda, Scossaline e Togli le lattonerie, nella palette, nel menu del tasto destro e in Progettazione › Manti e lattonerie.\n- Ogni lamiera ha le sue impostazioni, segue l'abbaino quando cambia misura o posizione ed entra in sezioni, computo e IFC.\n- Cappa di colmo: le due ali seguono la pendenza delle loro falde.\n- In Windows, eliminando una falda o un muro se ne vanno anche gli elementi che ci stanno sopra.\n\n## Novità della 7.34.0\n\n- **Scossalina di bordo, risvolto opposto**: nuova piega della lamiera dalla parte opposta del risvolto, al bordo interno dell'ala, con la sua misura (positiva verso l'alto, negativa verso il basso, 0 = senza). Le nuove scossaline nascono con 3 cm, quelle già posate restano come sono.\n- **Pulsanti − e +** accanto alle misure di scossaline e grondaie: un clic un passo, tenendo premuto continua, con Maiusc dieci volte tanto.\n- **Solo i parametri che servono**: nelle proprietà delle lattonerie le caselle inutili per il tipo scelto sono in grigio e non si selezionano; il motivo è nel suggerimento.\n- **Finestra dell'abbaino**: non scompare più quando se ne cambiano larghezza o altezza; la misura minima è 20 cm.\n",
+  "windows": {
+    "file": "G-BIM-exe-7.35.0.zip",
+    "sha256": "eec166a4ba4ed061cf5229be73ce7e30986a98fa6a7ddcc61a218f27614e63e2",
+    "size": 29091883
+  },
+  "web": {
+    "file": "G-BIM-web-7.35.0.html",
+    "sha256": "573a68c8f55d5d3dc9df2274e303cad4fcba1322b1d91924e775b10152b6988a",
+    "size": 18623186
+  }
+}
