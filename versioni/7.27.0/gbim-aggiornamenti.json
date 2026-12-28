@@ -1,0 +1,16 @@
+{
+  "version": "7.27.0",
+  "title": "G-BIM 7.27.0 — Specchia in ogni vista",
+  "date": "2026-12-27",
+  "notes": "## Novità della 7.27.0\n\n- **Specchia in ogni vista**: il comando ora si usa con i clic anche nelle sezioni, negli alzati e nella Finestra 3D, non solo in pianta.\n- **Sezioni e alzati**: l'asse è verticale; il primo clic lo mette, il secondo conferma.\n- **3D**: due clic danno il piano verticale, H il piano orizzontale, con l'anteprima prima di confermare.\n- **Tutto segue**: serramenti, parapetti delle scale, lucernari, abbaini e scossaline si specchiano con l'elemento su cui stanno, anche nelle copie.\n- **Riflessione vera**: mobili, solidi, lucernari, finestre d'angolo, facciate continue e scale scambiano davvero destra e sinistra.\n- **Scale a U e a C che girano a destra**: corretto il parapetto del secondo tratto, che finiva sul lato sbagliato.\n\n## Dalla 7.26.0\n\n- **Impostazioni in tempo reale**: nelle Impostazioni strumento e nelle proprietà di un oggetto ogni valore si applica mentre lo si scrive o lo si trascina, senza premere Invio né OK.\n- **Oggetti selezionati**: cambiano subito in pianta, nelle sezioni e nel 3D, anche più di uno alla volta.\n- **Anteprima**: la finestra dello strumento mostra l'elemento in 3D con i valori correnti.\n- **OK e Annulla**: OK conferma, Annulla riporta tutto com'era.\n- **Versione Windows**: forma del canale di gronda, tipo di scossalina, di controsoffitto e di percorso si scelgono da un elenco.",
+  "windows": {
+    "file": "G-BIM-exe-7.27.0.zip",
+    "sha256": "0ab3826c19c38cb8cd642429b1ca66580125af42a660cbf7600bc47a5b486b12",
+    "size": 28740145
+  },
+  "web": {
+    "file": "G-BIM-web-7.27.0.html",
+    "sha256": "9787a13bbd1008b74808743868287c4ae66c18978dc570da3e639ab4fe01d8a4",
+    "size": 18543425
+  }
+}
