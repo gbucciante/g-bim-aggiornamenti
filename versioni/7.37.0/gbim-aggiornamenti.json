@@ -1,0 +1,16 @@
+{
+  "version": "7.37.0",
+  "title": "G-BIM 7.37.0 — Pulsanti − e +, caselle in grigio, coordinate",
+  "date": "2026-12-28",
+  "notes": "## Novità della 7.37.0\n\n- **Pulsanti − e + accanto a ogni misura**, in tutti gli strumenti, nelle proprietà e nelle finestre di dialogo. Tenendo premuto il valore continua a scorrere; Maiusc cambia di 10 volte tanto, Alt di un decimo.\n- **Caselle in grigio**: quelle che non servono al tipo scelto restano al loro posto ma non si possono usare. Fermandosi sopra col mouse si legge il motivo.\n- **Coordinate X, Y, Z**: ogni elemento selezionato mostra la sua posizione. Scrivendo un valore l'elemento si sposta; con «Solo questo punto» si muove il solo vertice.\n- **Pilastri**: nuova «Quota base dal piano».\n- **Finestra 3D**: nel tasto destro, «Mostra tutto il modello» toglie il box di sezione o il ritaglio.\n- **Falde**: il «Taglio del cornicione» ora si chiama «Testa della falda (in gronda)». Le scelte sono le stesse.\n",
+  "windows": {
+    "file": "G-BIM-exe-7.37.0.zip",
+    "sha256": "91c4dd3b88b69a154383b93d06353967a43404798ca240096817ab6533cef366",
+    "size": 29020284
+  },
+  "web": {
+    "file": "G-BIM-web-7.37.0.html",
+    "sha256": "83a6aa01c793ef55fe2b6f8363fa53c365f3fd79f31f49d2a39dd22a92d8cd04",
+    "size": 18660892
+  }
+}
