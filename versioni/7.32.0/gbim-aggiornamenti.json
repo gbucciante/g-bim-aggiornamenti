@@ -1,0 +1,16 @@
+{
+  "version": "7.32.0",
+  "title": "G-BIM 7.32.0 — Coppi 3D e colmo dei tetti a strati",
+  "date": "2026-12-28",
+  "notes": "## Novità della 7.32.0\n\n- **Coppi 3D sui tetti a strati**: i coppi di colmo stanno a cavallo della linea di colmo, appoggiati alle due falde e chiusi con la malta.\n- I coppi arrivano fino al colmo e sono tagliati a filo lungo displuvi, compluvi, bordi e fori.\n- **Lucernari**: il manto arriva fino al telaio, che sale sopra i coppi invece di restare incassato.\n- Lo strato di tegole della struttura composta non si vede più doppio sotto i coppi 3D.\n- Vale anche per marsigliesi, tegole canadesi e lamiera, e per i progetti già salvati.\n",
+  "windows": {
+    "file": "G-BIM-exe-7.32.0.zip",
+    "sha256": "7bc4f80ac6bb72a35bd4c7eabd3f19ec571a000f2f7178d8cee467f3278245bd",
+    "size": 28916705
+  },
+  "web": {
+    "file": "G-BIM-web-7.32.0.html",
+    "sha256": "c7f8e42862f7cf74b08bb258aed3d9bd5def1b264e7494aeff8aa28266dd3262",
+    "size": 18591027
+  }
+}
