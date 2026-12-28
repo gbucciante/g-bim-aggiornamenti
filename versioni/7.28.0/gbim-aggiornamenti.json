@@ -1,0 +1,16 @@
+{
+  "version": "7.28.0",
+  "title": "G-BIM 7.28.0 — Trascina e Ruota in ogni vista",
+  "date": "2026-12-28",
+  "notes": "## Novità della 7.28.0\n\n- **Trascina e Ruota in ogni vista**: su Windows i due comandi, e le loro copie, ora prendono i clic anche nelle sezioni, negli alzati e nella Finestra 3D, con l'anteprima.\n- **Trascina in sezione e in alzato**: sposta lungo la vista e in quota. La distanza si può digitare.\n- **Ruota in sezione e in alzato**: inclina travi, falde, forme libere, oggetti di libreria e curve 3D. Muri, solai e gli altri elementi che non si inclinano restano fermi, e il comando lo dice.\n- **Quote corrette, su Windows e web**: le finestre selezionate insieme al loro muro non salgono più due volte; scale, controsoffitti e impianti si alzano davvero.\n- **Una finestra trascinata da sola** scorre lungo il suo muro.",
+  "windows": {
+    "file": "G-BIM-exe-7.28.0.zip",
+    "sha256": "842ffd43e0564c21cee17367a9cef368fb86bc26d98eac96ef518ad998e48d51",
+    "size": 28709111
+  },
+  "web": {
+    "file": "G-BIM-web-7.28.0.html",
+    "sha256": "079493cdf0c3dc6497746e53c74d8942fd1a3b4134f6bf5a1cbcb9677db3068f",
+    "size": 18546020
+  }
+}
