@@ -1,0 +1,16 @@
+{
+  "version": "7.38.0",
+  "title": "G-BIM 7.38.0 — Sposta, Copia, Ruota e Specchia: un comando ciascuno",
+  "date": "2026-12-28",
+  "notes": "## Novità della 7.38.0\n\n- **Sposta, Copia, Ruota e Specchia: un comando ciascuno.** Le varianti sono opzioni che compaiono durante il comando e si cambiano anche a metà.\n- **Sposta e Copia**: per valori, su un altro piano, anche in quota nel 3D; Copia ha anche «Più copie» e «Serie».\n- **Ruota**: tieni l'originale (C), punto di riferimento (R), 90° nei due versi, angolo scritto.\n- **Specchia**: cancella l'originale (C).\n- **Trasforma in porta, Trasforma in finestra**: con il tasto destro su una finestra o su una porta, o da Progettazione › Porte e finestre. Muro, posizione e larghezza restano gli stessi, e l'architrave resta alla sua quota.\n- **Offset anche per parapetti ed elementi 3D**: copia parallela con la stessa distanza su ogni tratto, in pianta e nella Finestra 3D. Parapetti, muri curvi, travi, impianti, solai, falde.\n- **Falda come facciata continua**: tasto destro sulla falda › Trasforma in facciata continua (montanti, traversi e vetri), e ritorno.\n- **Estendi a copertura per le facciate continue**, fino al solaio o sotto la falda, anche curve.\n- **Facciata continua a polilinea**: tratti diritti e archi con i montanti d'angolo uniti, oppure da una polilinea già disegnata.",
+  "windows": {
+    "file": "G-BIM-exe-7.38.0.zip",
+    "sha256": "472b2009171b945a6da992395b31e8b0f9bd7e57af03a05ccc2a723653907fe3",
+    "size": 29126948
+  },
+  "web": {
+    "file": "G-BIM-web-7.38.0.html",
+    "sha256": "95bea80d57ce4d7e485d180c238fa751b2960a44d15fe67901a3ad2b093cecac",
+    "size": 18724999
+  }
+}
