@@ -1,0 +1,16 @@
+{
+  "version": "7.39.0",
+  "title": "G-BIM 7.39.0 — Salva e apri in IFC 4.3",
+  "date": "2026-12-28",
+  "notes": "## Novità della 7.39.0\n\n- **Salva e apri in IFC 4.3.** Salva scrive l'IFC 4.3 e, accanto, il file .gbim con lo stesso nome. Apri propone gli IFC; i .gbim si aprono come prima.\n- **Riaperto in G-BIM il progetto torna identico**, in Windows e nel web: l'IFC contiene anche il progetto completo. Gli altri programmi lo leggono come un normale IFC 4.3.\n- **IFC modificato in un altro programma**: gli elementi cambiati si leggono dalla loro forma, gli altri tornano con i loro parametri, e un resoconto dice che cosa è cambiato.\n- **Un IFC di un altro programma non si sovrascrive** (Windows): quello di G-BIM si chiama «nome (G-BIM).ifc».\n- **Per salvare solo il .gbim**: in Windows Preferenze › «Salva e apri in IFC 4.3»; nel web Opzioni › Interfaccia come prima.",
+  "windows": {
+    "file": "G-BIM-exe-7.39.0.zip",
+    "sha256": "a5dfe362094e1cff25efa7f11471aa653df196ca3e8cf98a1b9caf70f686eea0",
+    "size": 29294413
+  },
+  "web": {
+    "file": "G-BIM-web-7.39.0.html",
+    "sha256": "5f445eba4e6ecaf02f0e7dcb91ba80de25e2f787fe9443df640f5624cb0e9f23",
+    "size": 18735431
+  }
+}
