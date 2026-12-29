@@ -1,0 +1,16 @@
+{
+  "version": "7.43.0",
+  "title": "G-BIM 7.43.0 — Canne fumarie: altezza minima sul tetto e terminale da disegnare",
+  "date": "2026-12-29",
+  "notes": "## Novità della 7.43.0\n\n- **Altezza minima sul tetto**: nell'inserimento della canna fumaria si sceglie subito quanto deve sporgere il camino, prima del clic in pianta. La misura parte dal lato a monte, dove il camino sporge di meno dalla falda, e arriva alla sommità del camino oppure alla cima del terminale. Le proprietà mostrano le quote che ne risultano, a monte e a valle.\n- **Terminale**: lastra su pilastrini, tettuccio a due o a quattro falde, a volta, a lamelle, cappello tondo, cono, eolico, aperto o da disegno. Di ogni forma si cambiano larghezza, profondità, sporto, luce, rialzo, spessore, pilastrini e materiale.\n- **Personalizza…**: apre il prospetto del terminale. Si trascinano i vertici, si aggiungono, dividono ed eliminano tratti, si scrivono le misure e si vede l'anteprima. «Modifica in pianta…» mette il prospetto in pianta, da cambiare con i comandi di disegno; poi tasto destro › «Aggiorna il terminale dal disegno».\n- Negli alzati della versione web la falda non copre più il pezzo di camino che ne esce.",
+  "windows": {
+    "file": "G-BIM-exe-7.43.0.zip",
+    "sha256": "2784e7f98656ef8db17ae5b817a9c61e26c9c3f0435fb5a2790f60dbfc4dcede",
+    "size": 30946356
+  },
+  "web": {
+    "file": "G-BIM-web-7.43.0.html",
+    "sha256": "35a4308baac3df227b724c81503cf8003e44f4f0142a4879b5de7bbfd1eeeef7",
+    "size": 18872611
+  }
+}
