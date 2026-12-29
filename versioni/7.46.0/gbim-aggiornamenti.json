@@ -1,0 +1,16 @@
+{
+  "version": "7.46.0",
+  "title": "G-BIM 7.46.0 — Caselle Spinbox per ogni misura",
+  "date": "2026-12-29",
+  "notes": "## Novità della 7.46.0\n\n- **Caselle Spinbox per ogni misura**: al posto dei pulsanti − e + c'è una sola casella di testo, con le freccette su e giù dentro il bordo destro. Vale in tutti gli strumenti, nelle proprietà, nelle finestre di dialogo, nel modellatore 3D e per l'angolo di Ruota.\n- Si scrive il numero o si clicca una freccetta; tenendola premuta il valore continua a scorrere. Con il cursore nella casella valgono anche i tasti ↑ e ↓. Maiusc cambia di 10 volte tanto, Alt di un decimo.\n- Le caselle che non servono al tipo scelto restano in grigio, con le freccette spente.\n",
+  "windows": {
+    "file": "G-BIM-exe-7.46.0.zip",
+    "sha256": "246d0cc5ce56292a2fd2a7edf204bb9eda562bc9d9841d5145c1401158334f6e",
+    "size": 30954803
+  },
+  "web": {
+    "file": "G-BIM-web-7.46.0.html",
+    "sha256": "0833c6577a584f924a5efb64fd974fcecb6b58abf4fb04232d02ba250a6d8066",
+    "size": 18890412
+  }
+}
