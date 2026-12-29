@@ -1,0 +1,16 @@
+{
+  "version": "7.42.0",
+  "title": "G-BIM 7.42.0 — Linee guida e righelli anche in sezioni e prospetti",
+  "date": "2026-12-29",
+  "notes": "## Novità della 7.42.0\n\n- **Linee guida da trascinare**: una linea guida si sposta andandoci sopra con la Freccia e trascinandola, anche quando passa sopra muri e altri elementi. Maiusc la ruota di 15° in 15°, riportata sul righello si elimina. Un clic senza trascinare seleziona come sempre l'elemento che sta sotto.\n- **Posizione esatta**: doppio clic sulla linea apre una finestra con la posizione dallo zero dei righelli e l'angolo.\n- **Incrocio dei righelli**: trascinando dall'incrocio si portano nel disegno la linea orizzontale e quella verticale insieme, e lo zero dei righelli va in quel punto. Spostandolo di nuovo le due linee lo seguono; doppio clic sull'incrocio riporta lo zero al punto di partenza. In pianta lo zero è l'origine utente, uguale per tutti i piani.\n- **Sezioni e prospetti**: righelli e linee guida ci sono anche qui, con linee e zero propri per ogni vista, salvati nel progetto; i punti disegnati si agganciano alle linee. Vista › Guide e telecamere › Elimina le linee guida della vista le toglie tutte.",
+  "windows": {
+    "file": "G-BIM-exe-7.42.0.zip",
+    "sha256": "a62561ea0b7556bd8a793386cdc542740b322a447678b3b3ca9585c4656e507b",
+    "size": 30792171
+  },
+  "web": {
+    "file": "G-BIM-web-7.42.0.html",
+    "sha256": "0b3f414d53c77b6e3c69e276a10451c2d38abb6355dff111f7ea5ea4c288acaf",
+    "size": 18834668
+  }
+}
