@@ -1,0 +1,16 @@
+{
+  "version": "7.44.0",
+  "title": "G-BIM 7.44.0 — Porte e finestre in sezione da 1:50 in su, con ante, vetro e maniglie",
+  "date": "2026-12-29",
+  "notes": "## Novità della 7.44.0\n\n- **Serramenti in sezione da 1:50 in su**: in pianta, dalla scala 1:50 (compresa), porte e finestre mostrano gli spessori veri di controtelaio, telaio, ante e vetrocamera, con le linee di vista e le maniglie. Le ante delle porte sono aperte con il loro spessore; quelle delle finestre sono chiuse, con la posizione aperta in linea sottile.\n- Vale per tutti i tipi di porta e finestra, tranne le finestre d'angolo, tonde e ovali, che tengono il simbolo di prima. A 1:100 resta il simbolo di sempre.\n- Oltre 1:50 (1:25, 1:20, 1:10…) si aggiungono guarnizioni, distanziatori del vetro e fermavetro.\n- Nelle tavole conta la scala del disegno sulla tavola.\n- Le maniglie si spengono con «Maniglie in pianta» del serramento; il dettaglio, con la Vista semplificata.\n\n## Novità della 7.43.0\n\n- **Altezza minima sul tetto**: nell'inserimento della canna fumaria si sceglie subito quanto deve sporgere il camino, prima del clic in pianta. La misura parte dal lato a monte, dove il camino sporge di meno dalla falda, e arriva alla sommità del camino oppure alla cima del terminale. Le proprietà mostrano le quote che ne risultano, a monte e a valle.\n- **Terminale**: lastra su pilastrini, tettuccio a due o a quattro falde, a volta, a lamelle, cappello tondo, cono, eolico, aperto o da disegno. Di ogni forma si cambiano larghezza, profondità, sporto, luce, rialzo, spessore, pilastrini e materiale.\n- **Personalizza…**: apre il prospetto del terminale. Si trascinano i vertici, si aggiungono, dividono ed eliminano tratti, si scrivono le misure e si vede l'anteprima. «Modifica in pianta…» mette il prospetto in pianta, da cambiare con i comandi di disegno; poi tasto destro › «Aggiorna il terminale dal disegno».\n- Negli alzati della versione web la falda non copre più il pezzo di camino che ne esce.",
+  "windows": {
+    "file": "G-BIM-exe-7.44.0.zip",
+    "sha256": "43f1bf95eebd50fc4711bde4fa0e3b44b8ca49b0e0cfc72c7284059161817515",
+    "size": 30975249
+  },
+  "web": {
+    "file": "G-BIM-web-7.44.0.html",
+    "sha256": "f6b5293cce1af9c0d3d7c52b911e02abf619cc5bd94c44df79de12f83208bb62",
+    "size": 18882415
+  }
+}
