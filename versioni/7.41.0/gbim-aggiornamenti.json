@@ -1,0 +1,16 @@
+{
+  "version": "7.41.0",
+  "title": "G-BIM 7.41.0 — Personalizza icone e stili di icone",
+  "date": "2026-12-29",
+  "notes": "## Novità della 7.41.0\n\n- **Opzioni › Personalizza icone…**: cambia l'icona di ogni strumento e di ogni comando di menu, barre e tasto destro. Si sceglie dal catalogo di G-BIM o si carica un'immagine propria (PNG, JPG, SVG…). Le modifiche si vedono subito; Annulla riporta tutto com'era.\n- **Stili di icone**: una serie completa si salva con un nome, si richiama dall'elenco, si rinomina, si elimina. Si esporta in un file .gbicone che si apre sia in Windows sia nel web.\n- **Torna alle icone originali** rimette quelle di G-BIM; gli stili salvati restano nell'elenco. Tasto destro su uno strumento per cambiare direttamente la sua icona.\n- **Nuova icona del muro**: lo strumento Muro ha un'icona nuova, un muro di mattoni in prospettiva, al posto del disegno che sembrava una scatola vuota.",
+  "windows": {
+    "file": "G-BIM-exe-7.41.0.zip",
+    "sha256": "71131ec18550eb13eeaca91a39f9b70249de6e80cea32709d0e189ce7aaa6b7d",
+    "size": 30770383
+  },
+  "web": {
+    "file": "G-BIM-web-7.41.0.html",
+    "sha256": "259fea377bc57e769384c347a0ca8b8682e398ce1624f0c40d22ac0007dfb56d",
+    "size": 18824593
+  }
+}
