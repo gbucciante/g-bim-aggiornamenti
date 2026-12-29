@@ -1,0 +1,16 @@
+{
+  "version": "7.45.0",
+  "title": "G-BIM 7.45.0 — Terminali cilindrici per i camini",
+  "date": "2026-12-29",
+  "notes": "## Novità della 7.45.0\n\n- **Terminali cilindrici** per le canne fumarie, fra le forme del terminale: cilindro liscio con cappello e cilindro ad anelli antivento, uno per canna, oppure un cilindro unico su tutto il camino, che con più canne affiancate diventa ovale.\n- Di ognuno si cambiano diametro o sporto, altezza del cilindro, luce sotto il cappello, spessori e materiale.\n- Con **Personalizza…** sono anche forme di partenza da ridisegnare.",
+  "windows": {
+    "file": "G-BIM-exe-7.45.0.zip",
+    "sha256": "3614b6e8b5e26080e7b02196dfee4f8482c65537441164fcb5d147724847a9a7",
+    "size": 30988562
+  },
+  "web": {
+    "file": "G-BIM-web-7.45.0.html",
+    "sha256": "404667540d263ac2f742a3257a49cf3e18d20ef1db10cae7f4448b721d98320f",
+    "size": 18888634
+  }
+}
