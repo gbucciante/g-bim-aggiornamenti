@@ -1,0 +1,16 @@
+{
+  "version": "7.40.1",
+  "title": "G-BIM 7.40.1 — Sposta su un altro piano, Copia con Invio, nuova icona del tetto",
+  "date": "2026-12-29",
+  "notes": "## Novità della 7.40.1\n\n- **Sposta su un altro piano**: l'elenco parte dal piano in cui si trova davvero l'elemento, non da quello aperto. Una finestra o una porta selezionata da sola passa nel muro che sta nella stessa posizione sull'altro piano, alla stessa altezza dal pavimento. Se un piano non va bene, accanto c'è scritto perché.\n- **Copia e Incolla di porte e finestre da sole**: la copia nasce nel muro del punto di arrivo, oppure più avanti nello stesso muro.\n- **Invio conferma il punto** in Sposta, Copia, Ruota e Specchia, in pianta, sezioni, alzati e 3D: prima chiudeva il comando senza fare niente.\n- **Nuova icona del tetto**: due falde con i corsi di tegole, al posto del rombo.\n\n## Comprende la 7.40.0\n\n- **Salva scrive l'IFC compresso (.ifczip)** e, accanto, il file .gbim. È lo stesso IFC 4.3 di prima, circa sei volte più piccolo. Apri legge .ifczip e .ifc; un progetto aperto da un .ifc resta .ifc.\n- **Archivio › Ottimizza file IFC**: riduce un IFC di qualunque programma togliendo geometrie e dati duplicati, dati orfani e spazi superflui. Elementi, proprietà e forme non cambiano; si salva una copia, con il resoconto di quanto si è tolto.\n- **Esporta IFCZIP** ora comprime davvero il file.",
+  "windows": {
+    "file": "G-BIM-exe-7.40.1.zip",
+    "sha256": "66ede8e2270471ead7be2181d7cfceb9dcd34a5850e31d4152fc5c23b91fc237",
+    "size": 29298475
+  },
+  "web": {
+    "file": "G-BIM-web-7.40.1.html",
+    "sha256": "74deecfa65bca6e726ea8236fed037193d750ad70b272ad464c38c09a787a0d0",
+    "size": 18779817
+  }
+}
