@@ -1,0 +1,16 @@
+{
+  "version": "7.45.1",
+  "title": "G-BIM 7.45.1 — Copia prende solo ciò che è selezionato",
+  "date": "2026-12-29",
+  "notes": "## Novità della 7.45.1\n\n- **Copia prende solo ciò che è selezionato**, in tutte le sue varianti: in pianta, negli alzati, nel 3D, su altri piani e negli appunti. Un muro da solo si copia senza finestre; se si selezionano anche finestre, porte o altri oggetti, vanno nel muro copiato.\n- **La copia resta selezionata per intero**, così la copia successiva prende le stesse cose.\n- Sposta, Taglia e Specchia continuano a portare con il muro ciò che ci sta sopra.\n\n## Comprende la 7.45.0\n\n- **Terminali cilindrici** per le canne fumarie, fra le forme del terminale: cilindro liscio con cappello e cilindro ad anelli antivento, uno per canna, oppure un cilindro unico su tutto il camino, che con più canne affiancate diventa ovale.\n- Di ognuno si cambiano diametro o sporto, altezza del cilindro, luce sotto il cappello, spessori e materiale.\n- Con **Personalizza…** sono anche forme di partenza da ridisegnare.",
+  "windows": {
+    "file": "G-BIM-exe-7.45.1.zip",
+    "sha256": "9475b8e678a199ba38151ddd78b9dc8ab803bfd8164b83beecfa0004c7e3e1eb",
+    "size": 30991161
+  },
+  "web": {
+    "file": "G-BIM-web-7.45.1.html",
+    "sha256": "a54981f415cc7d563a56378e4b2987b19e9247adad7c29b75147a48d17e6e45e",
+    "size": 18889154
+  }
+}
