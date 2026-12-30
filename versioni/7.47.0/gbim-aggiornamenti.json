@@ -1,0 +1,16 @@
+{
+  "version": "7.47.0",
+  "title": "G-BIM 7.47.0 — Canne fumarie in acciaio inox coibentato",
+  "date": "2026-12-30",
+  "notes": "## Novità della 7.47.0\n\n- **Canne fumarie in acciaio inox coibentato**, in Progettazione, accanto a «Canna fumaria». **Per interno**: un clic in pianta, senza cavedio in muratura; fora i solai sopra e il tetto. **Per esterno**: un clic accanto alla parete, la canna si accosta alla faccia del muro e sale lungo la facciata.\n- Doppia parete con lana di roccia: di norma diametro interno 200 mm e 25 mm di isolamento, entrambi modificabili. Ci sono fascette ai giunti, staffe a parete, raccordo a T per il generatore, faldale e collare sul tetto.\n- Cambiando diametro, la canna per esterno resta alla stessa distanza dal muro. Le caselle che non servono al tipo scelto sono in grigio.\n- **Terminali cilindrici dello stesso acciaio inox**: quello liscio prosegue la canna con lo stesso isolamento. Con «Personalizza…» si ridisegnano come gli altri.\n- Con «Tipo di canna fumaria» una canna già posata passa dalla muratura all'acciaio inox e viceversa. Nuovo materiale «Acciaio inox».",
+  "windows": {
+    "file": "G-BIM-exe-7.47.0.zip",
+    "sha256": "c1f0296ade969dc04eaabb6b0d014e432b06073ba739386bd327e0d0d290a9c3",
+    "size": 30963811
+  },
+  "web": {
+    "file": "G-BIM-web-7.47.0.html",
+    "sha256": "3de4a404700a0325cab7cfdb139d1de82abb879080aff739a428ae876ca1ef5e",
+    "size": 18915086
+  }
+}
